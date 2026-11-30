@@ -48,7 +48,7 @@
              swagger-core, resteasy, providers); jackson-core/databind 2.21.4 has HIGH CVEs fixed in 2.21.7.
              Import both Jackson BOMs ahead of spring-boot-dependencies so the whole Jackson 2 and 3 lines move. -->
         <jackson2.version>2.21.8</jackson2.version>
-        <jackson3.version>3.1.8</jackson3.version>
+        <jackson3.version>3.1.9</jackson3.version>
         <!-- Spring Boot 4 / Spring 7: Spring Framework CVE-2026-47884 / CVE-2026-47890 are fixed only in 7.0.9. -->
         <spring-framework.version>7.0.10</spring-framework.version>
         <spring-security.version>7.0.7</spring-security.version>

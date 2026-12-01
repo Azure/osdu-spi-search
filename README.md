@@ -9,6 +9,9 @@
 
 Search answers queries over the records indexed in a data partition, filtering by kind, text, attribute, and location, and pages through large result sets with a cursor.
 
+> [!NOTE]
+> Version 2.0.0 aligns version numbers across the OSDU SPI service repositories. The major bump does not by itself mark a breaking change.
+
 ## At a glance
 
 | | |

@@ -23,6 +23,7 @@ variables:
   SCHEMATHESIS_OPENAPI_YAML_ROUTE: /api/search/v2/api-docs.yaml
 
   CORE_BUILD_SUBDIR: search-core
+  SONAR_QUALITY_GATE: "required"
 
 include:
   - project: "osdu/platform/ci-cd-pipelines"

@@ -21,7 +21,7 @@ import tools.jackson.databind.node.ObjectNode;
 import jakarta.validation.ValidationException;
 import javassist.NotFoundException;
 import org.apache.http.HttpStatus;
-import org.elasticsearch.client.ResponseException;
+import co.elastic.clients.transport.rest5_client.low_level.ResponseException;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.InjectMocks;

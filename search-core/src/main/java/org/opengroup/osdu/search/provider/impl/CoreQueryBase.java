@@ -28,6 +28,7 @@ import co.elastic.clients.elasticsearch._types.query_dsl.*;
 import co.elastic.clients.elasticsearch.core.SearchRequest;
 import co.elastic.clients.elasticsearch.core.SearchResponse;
 import co.elastic.clients.elasticsearch.core.search.*;
+import co.elastic.clients.util.NamedValue;
 import com.fasterxml.jackson.core.exc.StreamConstraintsException;
 import com.google.common.base.Strings;
 import jakarta.inject.Inject;
@@ -284,13 +285,13 @@ abstract class CoreQueryBase {
 
     // set highlighter
     if (!Objects.isNull(request.getHighlightedFields())) {
-      Map<String, HighlightField> map = new HashMap<>();
+      List<NamedValue<HighlightField>> fields = new ArrayList<>();
       for (String field : request.getHighlightedFields()) {
         HighlightField highlightField =
             HighlightField.of(hf -> hf.fragmentSize(200).numberOfFragments(5));
-        map.put(field, highlightField);
+        fields.add(NamedValue.of(field, highlightField));
       }
-      Highlight highlight = Highlight.of(h -> h.fields(map));
+      Highlight highlight = Highlight.of(h -> h.fields(fields));
       sourceBuilder.highlight(highlight);
     }
 

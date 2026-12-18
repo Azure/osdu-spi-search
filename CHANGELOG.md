@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.0.1](https://github.com/Azure/osdu-spi-search/compare/v2.0.0...v2.0.1) (2026-12-18)
+
+
+### 🔧 Miscellaneous
+
+* **notice:** Refresh NOTICE from Component Governance ([3ed1844](https://github.com/Azure/osdu-spi-search/commit/3ed18440710360edf38f4d166d8ec446e9026386))
+* **notice:** Refresh NOTICE from Component Governance ([064f595](https://github.com/Azure/osdu-spi-search/commit/064f595e80c613cf12f690f3f78f77ffda48c63e))
+* Sync template updates ([7dcf5a9](https://github.com/Azure/osdu-spi-search/commit/7dcf5a93e0d944bbed27ef8815fd455dc02e6d39))
+* Sync template updates ([3ba9902](https://github.com/Azure/osdu-spi-search/commit/3ba9902f97872d1a43533994cdc670a950395595))
+* **template-sync:** Sync template updates (updated 2026-12-14) ([511c6a4](https://github.com/Azure/osdu-spi-search/commit/511c6a4b9b88236f2f32f328b172113e455ca507))
+* **template-sync:** Sync template updates 2026-12-17 ([e01017a](https://github.com/Azure/osdu-spi-search/commit/e01017ad001bbf98cc254c811f797a1616522fba))
+
 ## [2.0.0](https://github.com/Azure/osdu-spi-search/compare/v1.4.0...v2.0.0) (2026-12-01)
 
 

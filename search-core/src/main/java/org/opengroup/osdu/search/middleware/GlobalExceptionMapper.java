@@ -17,7 +17,7 @@ package org.opengroup.osdu.search.middleware;
 import javassist.NotFoundException;
 import org.apache.commons.lang3.StringUtils;
 import org.apache.commons.lang3.exception.ExceptionUtils;
-import org.elasticsearch.client.ResponseException;
+import co.elastic.clients.transport.rest5_client.low_level.ResponseException;
 import jakarta.servlet.http.HttpServletResponse;
 import org.opengroup.osdu.core.common.logging.JaxRsDpsLog;
 import org.opengroup.osdu.core.common.model.http.AppError;

@@ -273,7 +273,7 @@ public class CoreQueryServiceImplTest {
                      },
                      "from": 0,
                      "highlight": {
-                         "fields": {}
+                         "fields": []
                      },
                      "query": {
                          "bool": {
@@ -338,7 +338,7 @@ public class CoreQueryServiceImplTest {
                       },
                       "from": 0,
                       "highlight": {
-                          "fields": {}
+                          "fields": []
                       },
                       "query": {
                           "bool": {
@@ -403,7 +403,7 @@ public class CoreQueryServiceImplTest {
                    },
                    "from": 0,
                    "highlight": {
-                       "fields": {}
+                       "fields": []
                    },
                    "query": {
                        "bool": {
@@ -469,7 +469,7 @@ public class CoreQueryServiceImplTest {
                     },
                     "from": 0,
                     "highlight": {
-                        "fields": {}
+                        "fields": []
                     },
                     "query": {
                         "bool": {
@@ -535,7 +535,7 @@ public class CoreQueryServiceImplTest {
                     },
                     "from": 0,
                     "highlight": {
-                        "fields": {}
+                        "fields": []
                     },
                     "query": {
                         "bool": {
@@ -1015,7 +1015,7 @@ public class CoreQueryServiceImplTest {
                     },
                     "from": 0,
                     "highlight": {
-                        "fields": {}
+                        "fields": []
                     },
                     "query": {
                         "bool": {

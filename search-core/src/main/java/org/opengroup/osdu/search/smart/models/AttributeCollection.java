@@ -145,7 +145,7 @@ public class AttributeCollection {
     GetFieldMappingRequest request = GetFieldMappingRequest.of(gfmr -> gfmr.fields(fieldName));
 
     GetFieldMappingResponse response = client.indices().getFieldMapping(request);
-    Map<String, TypeFieldMappings> mappings = response.result();
+    Map<String, TypeFieldMappings> mappings = response.fieldMappings();
     Set<String> sets = mappings.keySet();
 
     for (String indices : sets) {

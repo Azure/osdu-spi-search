@@ -227,7 +227,7 @@ public class ScrollCoreQueryServiceImplIPolicyServiceTest {
 			"includes": []
 		  },
 		  "highlight": {
-			"fields": {}
+			"fields": []
 		  },
 		  "query": {
 			"bool": {

@@ -98,12 +98,12 @@ public class IndexAliasServiceImpl implements IndexAliasService {
   private Set<String> getAllExistingAliases(ElasticsearchClient restClient) throws IOException {
     GetAliasRequest request = new GetAliasRequest.Builder().build();
     GetAliasResponse response = restClient.indices().getAlias(request);
-    if (response.result().isEmpty()) {
+    if (response.aliases().isEmpty()) {
       return new HashSet<>();
     }
 
     Set<String> allAliases = new HashSet<>();
-    for (Map.Entry<String, IndexAliases> entry : response.result().entrySet()) {
+    for (Map.Entry<String, IndexAliases> entry : response.aliases().entrySet()) {
       List<String> aliaseNames = entry.getValue().aliases().keySet().stream().toList();
       allAliases.addAll(aliaseNames);
     }
@@ -143,7 +143,7 @@ public class IndexAliasServiceImpl implements IndexAliasService {
       throws IOException {
     GetAliasRequest request = GetAliasRequest.of(gar -> gar.name(index));
     GetAliasResponse response = restClient.indices().getAlias(request);
-    if (response.result().isEmpty()) {
+    if (response.aliases().isEmpty()) {
       /* index resolved from kind is actual concrete index
        * Example:
        * {
@@ -165,7 +165,7 @@ public class IndexAliasServiceImpl implements IndexAliasService {
        *    }
        * }
        */
-      for (Map.Entry<String, IndexAliases> entry : response.result().entrySet()) {
+      for (Map.Entry<String, IndexAliases> entry : response.aliases().entrySet()) {
         String actualIndex = entry.getKey();
         List<String> aliasesNames = entry.getValue().aliases().keySet().stream().toList();
         if (aliasesNames.contains(index)) {

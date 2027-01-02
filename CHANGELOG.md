@@ -1,5 +1,41 @@
 # Changelog
 
+## [2.0.1](https://github.com/Azure/osdu-spi-search/compare/v2.0.0...v2.0.1) (2027-01-02)
+
+
+### 🐛 Bug Fixes
+
+* Sync upstream changes from c3732e58 ([e634584](https://github.com/Azure/osdu-spi-search/commit/e634584d4dbe3f5498a94e7a8589410e51d20ef0))
+
+
+### 🔧 Miscellaneous
+
+* Generate filtered upstream tree ([b5d1da0](https://github.com/Azure/osdu-spi-search/commit/b5d1da053d0ed177da67ba2e35c3b8399c8df063))
+* Move the Elasticsearch client to 9.5.6 and switch to elasticsearch.9 ([c3732e5](https://github.com/Azure/osdu-spi-search/commit/c3732e5852ab7994c64a08c9c873faa68c35bfdb))
+* Move the Elasticsearch client to 9.5.6 and switch to elasticsearch.9 ([b095eb4](https://github.com/Azure/osdu-spi-search/commit/b095eb42a86a527036a3d74624a5fa4d34fd531a))
+* **notice:** Refresh NOTICE from Component Governance ([3ed1844](https://github.com/Azure/osdu-spi-search/commit/3ed18440710360edf38f4d166d8ec446e9026386))
+* **notice:** Refresh NOTICE from Component Governance ([064f595](https://github.com/Azure/osdu-spi-search/commit/064f595e80c613cf12f690f3f78f77ffda48c63e))
+* Sync template updates ([66f614d](https://github.com/Azure/osdu-spi-search/commit/66f614d306a29a8054a14ad3666097e1b7206b0b))
+* Sync template updates ([136524e](https://github.com/Azure/osdu-spi-search/commit/136524e8568e6229835a920f6c8c4d8a82f39f8c))
+* Sync template updates ([7dcf5a9](https://github.com/Azure/osdu-spi-search/commit/7dcf5a93e0d944bbed27ef8815fd455dc02e6d39))
+* Sync template updates ([3ba9902](https://github.com/Azure/osdu-spi-search/commit/3ba9902f97872d1a43533994cdc670a950395595))
+* **template-sync:** Sync template updates (updated 2026-12-14) ([511c6a4](https://github.com/Azure/osdu-spi-search/commit/511c6a4b9b88236f2f32f328b172113e455ca507))
+* **template-sync:** Sync template updates (updated 2026-12-21) ([cf57583](https://github.com/Azure/osdu-spi-search/commit/cf57583c3d1bf746d95587f0034889b3cf73eb30))
+* **template-sync:** Sync template updates (updated 2026-12-29) ([a3c2807](https://github.com/Azure/osdu-spi-search/commit/a3c280751e8e30b8a9f7af85659829e6600f91ff))
+* **template-sync:** Sync template updates 2026-12-17 ([e01017a](https://github.com/Azure/osdu-spi-search/commit/e01017ad001bbf98cc254c811f797a1616522fba))
+
+
+### 🔨 Build System
+
+* **deps:** Bump io.netty:netty-transport from 4.1.141.Final to 4.1.142.Final in /testing/search-test-azure ([512d338](https://github.com/Azure/osdu-spi-search/commit/512d3380c5208c68f54c74e3327f5b5fc3628a78))
+* **deps:** Bump io.netty:netty-transport in /testing/search-test-azure ([8091753](https://github.com/Azure/osdu-spi-search/commit/80917530b845f288830f919a0ffd446835ee1c82))
+
+
+### ⚙️ Continuous Integration
+
+* **sonar:** Enforce SonarCloud quality gate on merge requests ([1866827](https://github.com/Azure/osdu-spi-search/commit/186682751f754a06baa518e2d4418f58783cc064))
+* **sonar:** Enforce SonarCloud quality gate on merge requests ([b9a16f2](https://github.com/Azure/osdu-spi-search/commit/b9a16f2e491654424229375ff8b6b634868cc072))
+
 ## [2.0.0](https://github.com/Azure/osdu-spi-search/compare/v1.4.0...v2.0.0) (2026-12-01)
 
 
